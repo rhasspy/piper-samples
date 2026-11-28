@@ -5505,16 +5505,16 @@
         "speaker_id_map": {},
         "files": {
             "hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx": {
-                "size_bytes": 62950044,
-                "md5_digest": "d63d31559a4ccce62be938ab252a4804"
+                "size_bytes": 63221984,
+                "md5_digest": "39f76bf6bf4d9e5de47a79564c516096"
             },
             "hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx.json": {
-                "size_bytes": 5041,
-                "md5_digest": "b4aeeef53e2c469def82769aa4ce19eb"
+                "size_bytes": 6357,
+                "md5_digest": "bf5ca3199e730bba3a19de2b46844cb6"
             },
             "hi/hi_IN/rohan/medium/MODEL_CARD": {
-                "size_bytes": 359,
-                "md5_digest": "03084fa6c2367cf7d6aaba2a0bd79b71"
+                "size_bytes": 501,
+                "md5_digest": "99b8579b6c2dbbfb1d67dbdb78a9f136"
             }
         },
         "aliases": []
@@ -7496,6 +7496,48 @@
             "ru/ru_RU/ruslan/medium/MODEL_CARD": {
                 "size_bytes": 313,
                 "md5_digest": "7b50a255192cc1c44358d7cb20ddbb5c"
+            }
+        },
+        "aliases": []
+    },
+    "si_LK-google-medium": {
+        "key": "si_LK-google-medium",
+        "name": "google",
+        "language": {
+            "code": "si_LK",
+            "family": "si",
+            "region": "LK",
+            "name_native": "සිංහල",
+            "name_english": "Sinhala",
+            "country_english": "Sri Lanka"
+        },
+        "quality": "medium",
+        "num_speakers": 11,
+        "speaker_id_map": {
+            "sin_6314": 0,
+            "sin_5681": 1,
+            "sin_2282": 2,
+            "sin_2241": 3,
+            "sin_4191": 4,
+            "sin_7183": 5,
+            "sin_6897": 6,
+            "sin_9228": 7,
+            "sin_3531": 8,
+            "sin_3688": 9,
+            "sin_4499": 10
+        },
+        "files": {
+            "si/si_LK/google/medium/si_LK-google-medium.onnx": {
+                "size_bytes": 76772275,
+                "md5_digest": "df473b4141195e0a54bd8251878fb49d"
+            },
+            "si/si_LK/google/medium/si_LK-google-medium.onnx.json": {
+                "size_bytes": 6396,
+                "md5_digest": "9a1e063c69eaaefcfed6edd7852014a2"
+            },
+            "si/si_LK/google/medium/MODEL_CARD": {
+                "size_bytes": 555,
+                "md5_digest": "c98f395738eaad264cd50685ca51d008"
             }
         },
         "aliases": []
