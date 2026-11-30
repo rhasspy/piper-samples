@@ -6362,16 +6362,16 @@
         "speaker_id_map": {},
         "files": {
             "ml/ml_IN/arjun/medium/ml_IN-arjun-medium.onnx": {
-                "size_bytes": 62950044,
-                "md5_digest": "4f20109c108aa80f46df85ab9cda5daa"
+                "size_bytes": 63221984,
+                "md5_digest": "8edb62ae1ebdac7ab4e4e49b36d669f3"
             },
             "ml/ml_IN/arjun/medium/ml_IN-arjun-medium.onnx.json": {
-                "size_bytes": 5044,
-                "md5_digest": "18454efcad5bb889ee4cb1cb035993f5"
+                "size_bytes": 6243,
+                "md5_digest": "92b2263fd28b3de6a30cdf1a517035f1"
             },
             "ml/ml_IN/arjun/medium/MODEL_CARD": {
-                "size_bytes": 308,
-                "md5_digest": "eb0037396b93f38ffbc093dba42cf8be"
+                "size_bytes": 450,
+                "md5_digest": "7a0ee5b0ef9051b72f2da2b4644e7dff"
             }
         },
         "aliases": []
@@ -8002,6 +8002,36 @@
             "tr/tr_TR/dfki/medium/MODEL_CARD": {
                 "size_bytes": 319,
                 "md5_digest": "870d6bc19719328699449cb7b4dd56cf"
+            }
+        },
+        "aliases": []
+    },
+    "uk_UA-lada-medium": {
+        "key": "uk_UA-lada-medium",
+        "name": "lada",
+        "language": {
+            "code": "uk_UA",
+            "family": "uk",
+            "region": "UA",
+            "name_native": "украї́нська мо́ва",
+            "name_english": "Ukrainian",
+            "country_english": "Ukraine"
+        },
+        "quality": "medium",
+        "num_speakers": 1,
+        "speaker_id_map": {},
+        "files": {
+            "uk/uk_UA/lada/medium/uk_UA-lada-medium.onnx": {
+                "size_bytes": 63221984,
+                "md5_digest": "749a5da333d48b7336a77808e1628e6c"
+            },
+            "uk/uk_UA/lada/medium/uk_UA-lada-medium.onnx.json": {
+                "size_bytes": 6159,
+                "md5_digest": "0cd87beb6238d2ba40b7c763a32f079d"
+            },
+            "uk/uk_UA/lada/medium/MODEL_CARD": {
+                "size_bytes": 661,
+                "md5_digest": "5170f5e381bd81fb2b08ff54a6ab53b3"
             }
         },
         "aliases": []
