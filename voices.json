@@ -5319,16 +5319,16 @@
         },
         "files": {
             "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx": {
-                "size_bytes": 76733615,
-                "md5_digest": "6837ede9408c7e1b39fa4a126af9e865"
+                "size_bytes": 76753841,
+                "md5_digest": "4ba2957995b89edfef5596b031015efb"
             },
             "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx.json": {
-                "size_bytes": 4996,
-                "md5_digest": "574571ae93aba72dbd159582981037da"
+                "size_bytes": 6307,
+                "md5_digest": "ac9461ce0b65531a7ebdae949ac66c5b"
             },
             "fr/fr_FR/upmc/medium/MODEL_CARD": {
-                "size_bytes": 316,
-                "md5_digest": "9a49df5c79d89290ac626ebe08f05830"
+                "size_bytes": 653,
+                "md5_digest": "2843d947f4e9df57a3d8218f6c3e3fc8"
             }
         },
         "aliases": []
