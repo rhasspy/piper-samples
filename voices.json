@@ -1192,8 +1192,8 @@
                 "md5_digest": "4c0fa2c6763bf49b343cbb4f655a147b"
             },
             "en/en_GB/alan/low/MODEL_CARD": {
-                "size_bytes": 309,
-                "md5_digest": "b116c3cbdebac99ade9af03807cb9301"
+                "size_bytes": 438,
+                "md5_digest": "e7b75df4c9402f362491e5d7b4f18f8e"
             }
         },
         "aliases": [
@@ -1224,8 +1224,8 @@
                 "md5_digest": "7904db70c161a437d9a7182708bf864a"
             },
             "en/en_GB/alan/medium/MODEL_CARD": {
-                "size_bytes": 462,
-                "md5_digest": "459feb05f94ca6f42595dbaa5cc715cf"
+                "size_bytes": 591,
+                "md5_digest": "0a98fd516217dcb3d414a6d7ce2dbbc6"
             }
         },
         "aliases": []
