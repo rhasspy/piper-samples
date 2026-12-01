@@ -1216,16 +1216,16 @@
         "speaker_id_map": {},
         "files": {
             "en/en_GB/alan/medium/en_GB-alan-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "8f6b35eeb8ef6269021c6cb6d2414c9b"
+                "size_bytes": 63221984,
+                "md5_digest": "496b1d420e2623d0bc0649cfdca23650"
             },
             "en/en_GB/alan/medium/en_GB-alan-medium.onnx.json": {
-                "size_bytes": 4888,
-                "md5_digest": "b11d9afd0a8f5372c42a52fbd6e021d4"
+                "size_bytes": 6251,
+                "md5_digest": "7904db70c161a437d9a7182708bf864a"
             },
             "en/en_GB/alan/medium/MODEL_CARD": {
-                "size_bytes": 320,
-                "md5_digest": "24a2232470ca1be071debf53c984666e"
+                "size_bytes": 462,
+                "md5_digest": "459feb05f94ca6f42595dbaa5cc715cf"
             }
         },
         "aliases": []
