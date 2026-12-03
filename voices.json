@@ -7872,16 +7872,16 @@
         "speaker_id_map": {},
         "files": {
             "te/te_IN/maya/medium/te_IN-maya-medium.onnx": {
-                "size_bytes": 62950044,
-                "md5_digest": "604fa4083118495c0fff55826ffccefe"
+                "size_bytes": 63221984,
+                "md5_digest": "94aecfcf357d8d474b32862eebcf0f84"
             },
             "te/te_IN/maya/medium/te_IN-maya-medium.onnx.json": {
-                "size_bytes": 5040,
-                "md5_digest": "58a134cd3f762e9da9d6bdf72bf3d93c"
+                "size_bytes": 6161,
+                "md5_digest": "9cb2cbb47f1d6ff99b234c8341e94c45"
             },
             "te/te_IN/maya/medium/MODEL_CARD": {
-                "size_bytes": 318,
-                "md5_digest": "c01b34f46af0b9adc394ec01c1db618a"
+                "size_bytes": 495,
+                "md5_digest": "5056303cb17d2ecee67f711e9772ae60"
             }
         },
         "aliases": []
