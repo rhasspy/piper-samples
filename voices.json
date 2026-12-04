@@ -6392,16 +6392,16 @@
         "speaker_id_map": {},
         "files": {
             "ml/ml_IN/meera/medium/ml_IN-meera-medium.onnx": {
-                "size_bytes": 62950044,
-                "md5_digest": "3eb7b05d25c1551f7a7cec1e1c153b1f"
+                "size_bytes": 63221984,
+                "md5_digest": "6106fce0778ac06e70a65ca3748db3d2"
             },
             "ml/ml_IN/meera/medium/ml_IN-meera-medium.onnx.json": {
-                "size_bytes": 5045,
-                "md5_digest": "64c2eee28c62e3a072ccc2ea3d812748"
+                "size_bytes": 6218,
+                "md5_digest": "1a7ccc806991a70a81f5c9108d3af662"
             },
             "ml/ml_IN/meera/medium/MODEL_CARD": {
-                "size_bytes": 308,
-                "md5_digest": "626a0c1d744d0ce6ffca95665c526939"
+                "size_bytes": 485,
+                "md5_digest": "8813dfa29c0c444bd29839a3f8c35db2"
             }
         },
         "aliases": []
