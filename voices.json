@@ -1444,16 +1444,16 @@
         },
         "files": {
             "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx": {
-                "size_bytes": 76737711,
-                "md5_digest": "3634c3b388165d3b698ea07ba3cac7d2"
+                "size_bytes": 76757937,
+                "md5_digest": "b6a30fee16689731337fb1f6f0c3534b"
             },
             "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx.json": {
-                "size_bytes": 5076,
-                "md5_digest": "c30f92604f6ce3f378e7211440f13c8f"
+                "size_bytes": 6407,
+                "md5_digest": "e02cfda1ee21125814da53fa2d05efa5"
             },
             "en/en_GB/semaine/medium/MODEL_CARD": {
-                "size_bytes": 332,
-                "md5_digest": "340045a0ec470eaf3bec271ea746f946"
+                "size_bytes": 509,
+                "md5_digest": "32e181701afabc254f4db645d8562395"
             }
         },
         "aliases": []
@@ -7150,16 +7150,16 @@
         "speaker_id_map": {},
         "files": {
             "pl/pl_PL/mc_speech/medium/pl_PL-mc_speech-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "a927e2f2c882bb40cbc2e5f3356ce19b"
+                "size_bytes": 63221984,
+                "md5_digest": "7d58732526efb16ee7cc5010c39f6b9d"
             },
             "pl/pl_PL/mc_speech/medium/pl_PL-mc_speech-medium.onnx.json": {
-                "size_bytes": 4961,
-                "md5_digest": "3f506e68bb9531b11e94e5f5dda5dd21"
+                "size_bytes": 6205,
+                "md5_digest": "032e61c354d782253596c684a40187a2"
             },
             "pl/pl_PL/mc_speech/medium/MODEL_CARD": {
-                "size_bytes": 296,
-                "md5_digest": "affe6073af7777237f73d0768103547e"
+                "size_bytes": 438,
+                "md5_digest": "fb025faf3d1f1a017b65ad3a84054ae2"
             }
         },
         "aliases": []
