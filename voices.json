@@ -1847,16 +1847,16 @@
         "speaker_id_map": {},
         "files": {
             "en/en_US/hfc_male/medium/en_US-hfc_male-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "cd2fda1933f0653d3ddc85e5f30ebdd2"
+                "size_bytes": 63221984,
+                "md5_digest": "41c00fb6a9850c30c3aecfb4c03d1ac6"
             },
             "en/en_US/hfc_male/medium/en_US-hfc_male-medium.onnx.json": {
-                "size_bytes": 5033,
-                "md5_digest": "9b4849dbc1e72f35de7391528dea60d9"
+                "size_bytes": 6383,
+                "md5_digest": "4b14c3d08f6cc9894ec499a6b1842ebb"
             },
             "en/en_US/hfc_male/medium/MODEL_CARD": {
-                "size_bytes": 352,
-                "md5_digest": "0bc174f6fe7a6d795a790110e8bf9096"
+                "size_bytes": 494,
+                "md5_digest": "7b4dd4df25b70c3ffc99d6649372bc98"
             }
         },
         "aliases": []
