@@ -7454,16 +7454,16 @@
         "speaker_id_map": {},
         "files": {
             "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "21fbe77fdc68bdc35d7adb6bf4f52199"
+                "size_bytes": 63221984,
+                "md5_digest": "a7e61525daefc165af950d664ce644dd"
             },
             "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx.json": {
-                "size_bytes": 4765,
-                "md5_digest": "e239bb7f22d5de4a44ec6b1cb6c06bb5"
+                "size_bytes": 6142,
+                "md5_digest": "1a22baddac31c67f5c0a20635a076955"
             },
             "ru/ru_RU/irina/medium/MODEL_CARD": {
-                "size_bytes": 271,
-                "md5_digest": "397e67453b4ea5a95642673d0debb5ba"
+                "size_bytes": 448,
+                "md5_digest": "a7c3cb148c767f0826d6f63bbd43ec34"
             }
         },
         "aliases": [
