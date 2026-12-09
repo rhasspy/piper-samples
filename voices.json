@@ -115,16 +115,16 @@
         "speaker_id_map": {},
         "files": {
             "ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "c0697df8a7fb180079cc5ac523f91a8e"
+                "size_bytes": 63221984,
+                "md5_digest": "2ea13b5f01be591a353183f356f8ab20"
             },
             "ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx.json": {
-                "size_bytes": 5024,
-                "md5_digest": "dd70b31eb5a395907241b1e5367ace3a"
+                "size_bytes": 6084,
+                "md5_digest": "3ad8c5fb2a847629b6fce8ec19bd526a"
             },
             "ar/ar_JO/kareem/medium/MODEL_CARD": {
-                "size_bytes": 283,
-                "md5_digest": "9ec7a4a27b89946848dce9b7f5c53cfd"
+                "size_bytes": 426,
+                "md5_digest": "91af95de33bb38b317f880960ab6f9c3"
             }
         },
         "aliases": []
@@ -7486,16 +7486,16 @@
         "speaker_id_map": {},
         "files": {
             "ru/ru_RU/ruslan/medium/ru_RU-ruslan-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "731eb188e63b4c57320e38047ba2d850"
+                "size_bytes": 63221984,
+                "md5_digest": "6dc14778060ebe7ffb56e7270fb05e53"
             },
             "ru/ru_RU/ruslan/medium/ru_RU-ruslan-medium.onnx.json": {
-                "size_bytes": 4882,
-                "md5_digest": "ae6e273bd38d6ecb05c2d1969b24db0c"
+                "size_bytes": 6216,
+                "md5_digest": "4cfcf3869c529cc61161b70bf9a8dea4"
             },
             "ru/ru_RU/ruslan/medium/MODEL_CARD": {
-                "size_bytes": 313,
-                "md5_digest": "7b50a255192cc1c44358d7cb20ddbb5c"
+                "size_bytes": 455,
+                "md5_digest": "3728440347b1af7edb81d147eedd105a"
             }
         },
         "aliases": []
