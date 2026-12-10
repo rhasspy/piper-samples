@@ -1,0 +1,22 @@
+# Model card for cv30fd02 (medium)
+
+* Language: uz_UZ (Uzbek, Uzbekistan)
+* Speakers: 1
+* Quality: medium
+* Samplerate: 22,050Hz
+
+## Dataset
+
+* URL: https://commonvoice.mozilla.org/uz
+* Source: Mozilla Common Voice 27.0 (2026-09-11), Uzbek, the recordings of one contributor (client_id 30fd02023d…)
+* License: CC0 1.0
+
+Validated clips plus unvoted clips with no down-votes (21,126 utterances, 22.4 hours). A second person records on the same client_id in later clips; those were removed with a speaker-embedding filter (TitaNet-L cosine similarity). Latin-script transcripts, with all apostrophe variants folded to ASCII '.
+
+## Training
+
+Finetuned from the U.S. English hifi_tts_92 base model (medium quality; the voice of Cori Samuel, Hi-Fi TTS reader 92), with MRD and SDP.
+
+Default inference settings are noise_scale 0.5 and noise_w 0.333.
+
+Requires Piper 1.9.0 or higher: older versions read Uzbek "ch" as "t" (espeak-ng Kyrgyz IPA fix, OHF-Voice/piper1-gpl#400).
