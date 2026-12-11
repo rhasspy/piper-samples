@@ -14,6 +14,6 @@
 
 Finetuned from the rdh base model (medium quality; nl_BE, one Flemish speaker, CC0), with MRD and SDP.
 
-Default inference settings are noise_scale 0.5 and noise_w 0.333, with a 0.1 s pause after commas, colons and semicolons.
+Default inference settings are noise_scale 0.5 and noise_w 0.333. The config keeps the old voice's phoneme_silence (0.1 s after commas, colons and semicolons), which only the original C++ Piper (1.2 and earlier) applies; current Piper ignores it.
 
 Requires Piper 1.5 or higher.
