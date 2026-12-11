@@ -7992,16 +7992,16 @@
         "speaker_id_map": {},
         "files": {
             "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "f51287b350a042dd8d67b2b215145e5a"
+                "size_bytes": 63221984,
+                "md5_digest": "fb614e65cc49fb2041bb2896f6fb0f25"
             },
             "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx.json": {
-                "size_bytes": 4960,
-                "md5_digest": "683c97d5bf7588abb4d7b9ff556c9466"
+                "size_bytes": 6240,
+                "md5_digest": "d360e44e880c2260a36908545777860c"
             },
             "tr/tr_TR/dfki/medium/MODEL_CARD": {
-                "size_bytes": 319,
-                "md5_digest": "870d6bc19719328699449cb7b4dd56cf"
+                "size_bytes": 517,
+                "md5_digest": "177454672042272071dc4a4753c612bd"
             }
         },
         "aliases": []
