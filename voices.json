@@ -2059,16 +2059,16 @@
         "speaker_id_map": {},
         "files": {
             "en/en_US/kusal/medium/en_US-kusal-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "95334de7385a03c5c9de25b920c33492"
+                "size_bytes": 63221984,
+                "md5_digest": "bddef4d1b64369f48f9daf474177f3c1"
             },
             "en/en_US/kusal/medium/en_US-kusal-medium.onnx.json": {
-                "size_bytes": 4884,
-                "md5_digest": "722e434f8e1a768dd6b6fab5b4cfde4d"
+                "size_bytes": 6436,
+                "md5_digest": "34d593f8040f314df1b00e703ed6327f"
             },
             "en/en_US/kusal/medium/MODEL_CARD": {
-                "size_bytes": 279,
-                "md5_digest": "b627e950e8e10a1ec7b30e5f9b312a05"
+                "size_bytes": 421,
+                "md5_digest": "c8fc21016c3f1a6f5fc05f1019c024c0"
             }
         },
         "aliases": []
@@ -5970,16 +5970,16 @@
         "speaker_id_map": {},
         "files": {
             "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "83bd40f8d176a83d3d8d605fada2a5e7"
+                "size_bytes": 63221984,
+                "md5_digest": "bc74caa4220bc6b4b8787438e047ec03"
             },
             "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx.json": {
-                "size_bytes": 4842,
-                "md5_digest": "f992d9a6887cce43e707119e66c0db55"
+                "size_bytes": 6006,
+                "md5_digest": "4c4155360b4323b34f96249ef2050ac5"
             },
             "ka/ka_GE/natia/medium/MODEL_CARD": {
-                "size_bytes": 288,
-                "md5_digest": "81ac71dd5b3dac89bf7762bf7b738c95"
+                "size_bytes": 465,
+                "md5_digest": "d991f4c9180349a57d431f4fdfd38fe9"
             }
         },
         "aliases": []
@@ -6242,16 +6242,16 @@
         "speaker_id_map": {},
         "files": {
             "lb/lb_LU/marylux/medium/lb_LU-marylux-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "966856e665a46cee45cb0cd2c475f8d5"
+                "size_bytes": 63221984,
+                "md5_digest": "d2e1e2b3738bd2cbf478492d9eddfc00"
             },
             "lb/lb_LU/marylux/medium/lb_LU-marylux-medium.onnx.json": {
-                "size_bytes": 4979,
-                "md5_digest": "aea98b0e4fecaa0b3b7adc2048561095"
+                "size_bytes": 6314,
+                "md5_digest": "6a169d29763d885bf9e54fa742246bce"
             },
             "lb/lb_LU/marylux/medium/MODEL_CARD": {
-                "size_bytes": 330,
-                "md5_digest": "1eeb3d600789cdd8b3f23866023d8543"
+                "size_bytes": 507,
+                "md5_digest": "4923cfcc593a7c03bc2a27cae63ec6f1"
             }
         },
         "aliases": []
