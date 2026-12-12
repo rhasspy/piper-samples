@@ -6,15 +6,13 @@
   "espeak": {
     "voice": "id"
   },
-  "dataset": "news_tts",
-  "piper_version": "1.3.0",
   "phoneme_type": "espeak",
   "num_symbols": 256,
   "num_speakers": 1,
   "inference": {
-    "noise_scale": 0.667,
+    "noise_scale": 0.5,
     "length_scale": 1.0,
-    "noise_w": 0.8
+    "noise_w": 0.333
   },
   "phoneme_id_map": {
     "_": [
@@ -499,7 +497,93 @@
     ],
     "ʷ": [
       160
+    ],
+    "aɪ": [
+      161
+    ],
+    "aʊ": [
+      162
+    ],
+    "ɔɪ": [
+      163
+    ],
+    "eɪ": [
+      164
+    ],
+    "oʊ": [
+      165
     ]
+  },
+  "speaker_id_map": {},
+  "hop_length": 256,
+  "default_speaker_id": 0,
+  "piper_version": "1.5.0",
+  "vowel_clusters": [
+    [
+      "a",
+      "ɪ"
+    ],
+    [
+      "a",
+      "ʊ"
+    ],
+    [
+      "e",
+      "ɪ"
+    ],
+    [
+      "o",
+      "ʊ"
+    ],
+    [
+      "ɔ",
+      "ɪ"
+    ]
+  ],
+  "phoneme_counts": {
+    " ": 11922,
+    "!": 8,
+    ",": 349,
+    ".": 1820,
+    "?": 221,
+    "a": 14718,
+    "b": 2165,
+    "c": 115,
+    "d": 4013,
+    "e": 243,
+    "f": 422,
+    "h": 1730,
+    "i": 6022,
+    "j": 944,
+    "k": 3909,
+    "l": 2810,
+    "m": 3700,
+    "n": 5092,
+    "o": 2008,
+    "p": 2541,
+    "r": 4102,
+    "s": 3822,
+    "t": 4579,
+    "u": 4150,
+    "v": 141,
+    "w": 528,
+    "x": 110,
+    "z": 161,
+    "ŋ": 2046,
+    "ɔ": 257,
+    "ə": 4328,
+    "ɛ": 2131,
+    "ɡ": 1194,
+    "ɲ": 639,
+    "ɹ": 1,
+    "ʃ": 497,
+    "ʒ": 870,
+    "ˈ": 12851,
+    "ˌ": 1726,
+    "χ": 54,
+    "̧": 115,
+    "aɪ": 601,
+    "aʊ": 320
   },
   "language": {
     "code": "id_ID",
@@ -508,5 +592,6 @@
     "name_native": "Bahasa Indonesia",
     "name_english": "Indonesian",
     "country_english": "Indonesia"
-  }
+  },
+  "dataset": "news_tts"
 }

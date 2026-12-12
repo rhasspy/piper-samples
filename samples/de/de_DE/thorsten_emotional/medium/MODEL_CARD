@@ -12,4 +12,8 @@
 
 ## Training
 
-Finetuned from German thorsten voice (medium quality).
+Finetuned from the German thorsten voice (medium quality), which was itself finetuned from the rdh base model (nl_BE, one Flemish speaker, CC0), with MRD and SDP. The eight emotions are speakers 0-7.
+
+Default inference settings are noise_scale 0.5 and noise_w 0.333.
+
+Requires Piper 1.5 or higher.

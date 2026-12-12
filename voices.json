@@ -1064,16 +1064,16 @@
         },
         "files": {
             "de/de_DE/thorsten_emotional/medium/de_DE-thorsten_emotional-medium.onnx": {
-                "size_bytes": 76745905,
-                "md5_digest": "7cc67d24d9d0b34d7a4f6224d16236b9"
+                "size_bytes": 76766131,
+                "md5_digest": "267acacfbc673ee892dd7b0394d1b036"
             },
             "de/de_DE/thorsten_emotional/medium/de_DE-thorsten_emotional-medium.onnx.json": {
-                "size_bytes": 5031,
-                "md5_digest": "1abac7e46522f774217c170da222f2a6"
+                "size_bytes": 6471,
+                "md5_digest": "cf809e0a5a39ff0fa07ad950e3838d55"
             },
             "de/de_DE/thorsten_emotional/medium/MODEL_CARD": {
-                "size_bytes": 302,
-                "md5_digest": "91874c31e5b2e497ecda2ea8e6fda4a7"
+                "size_bytes": 545,
+                "md5_digest": "2b3773730b0e75fcee7daff4d521a27c"
             }
         },
         "aliases": []
@@ -2114,16 +2114,16 @@
         },
         "files": {
             "en/en_US/l2arctic/medium/en_US-l2arctic-medium.onnx": {
-                "size_bytes": 76778673,
-                "md5_digest": "a71d8acf9b01676931cd548f739382cd"
+                "size_bytes": 76798899,
+                "md5_digest": "e8c3014db60614418d3e4443b8eeb20c"
             },
             "en/en_US/l2arctic/medium/en_US-l2arctic-medium.onnx.json": {
-                "size_bytes": 5252,
-                "md5_digest": "a0f29a10628f08dccd757aca57ccb163"
+                "size_bytes": 6715,
+                "md5_digest": "96f05aa8049a75b533e8a7a0d816451b"
             },
             "en/en_US/l2arctic/medium/MODEL_CARD": {
-                "size_bytes": 365,
-                "md5_digest": "8d5e9dc31cba2a9b7ee68a2a70e084f2"
+                "size_bytes": 542,
+                "md5_digest": "6264dce5d3fb7f45544b5723907dc297"
             }
         },
         "aliases": []
@@ -5655,16 +5655,16 @@
         "speaker_id_map": {},
         "files": {
             "id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx": {
-                "size_bytes": 62950044,
-                "md5_digest": "17de01db7ac654655436b6e509893c72"
+                "size_bytes": 63221984,
+                "md5_digest": "119c9f6b4169a858a9777b1db9ab880f"
             },
             "id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx.json": {
-                "size_bytes": 5050,
-                "md5_digest": "c023cfa031cc9ed4cf5dd8d2ef1e48ed"
+                "size_bytes": 6141,
+                "md5_digest": "11024b46b18877e77e8b742f98834ea4"
             },
             "id/id_ID/news_tts/medium/MODEL_CARD": {
-                "size_bytes": 316,
-                "md5_digest": "3479caa1c8372b776fc2f1900186aaba"
+                "size_bytes": 513,
+                "md5_digest": "436e412f4f6eadce597dbc7c02a819a4"
             }
         },
         "aliases": []
