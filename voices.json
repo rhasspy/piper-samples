@@ -7618,16 +7618,16 @@
         "speaker_id_map": {},
         "files": {
             "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx": {
-                "size_bytes": 63511038,
-                "md5_digest": "01888cba8f112271d2cdb6c9de17aae7"
+                "size_bytes": 63221984,
+                "md5_digest": "580fba4ea36face334664f3764236245"
             },
             "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx.json": {
-                "size_bytes": 4961,
-                "md5_digest": "ceae64fc2a4411475ef23ebd307d1c53"
+                "size_bytes": 6208,
+                "md5_digest": "0eb4a997a03adb251fa172157fa6057d"
             },
             "sq/sq_AL/edon/medium/MODEL_CARD": {
-                "size_bytes": 280,
-                "md5_digest": "16caa2b0f1ec47cbd61b9d6f66b28a29"
+                "size_bytes": 423,
+                "md5_digest": "61bb02d770d42c03a9c1839fed2db9a1"
             }
         },
         "aliases": []
@@ -7651,16 +7651,16 @@
         },
         "files": {
             "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx": {
-                "size_bytes": 76733615,
-                "md5_digest": "02c6e27ac7b4dfa84272df89edca9feb"
+                "size_bytes": 76753841,
+                "md5_digest": "a669befda971391a59d1795f46089797"
             },
             "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx.json": {
-                "size_bytes": 4999,
-                "md5_digest": "dacee7595352af9b4d78bb42237bd759"
+                "size_bytes": 6385,
+                "md5_digest": "5a566e7ec7427f6816f3d642e05303a8"
             },
             "sr/sr_RS/serbski_institut/medium/MODEL_CARD": {
-                "size_bytes": 343,
-                "md5_digest": "407a5b8ebef4877405de2e89eb806633"
+                "size_bytes": 485,
+                "md5_digest": "968453e002ed347c82171c502d106a4b"
             }
         },
         "aliases": []
@@ -7852,6 +7852,76 @@
             "ta/ta_IN/google/medium/MODEL_CARD": {
                 "size_bytes": 469,
                 "md5_digest": "d04dedd4eec59c5e8ff8130d28aa124a"
+            }
+        },
+        "aliases": []
+    },
+    "te_IN-google-medium": {
+        "key": "te_IN-google-medium",
+        "name": "google",
+        "language": {
+            "code": "te_IN",
+            "family": "te",
+            "region": "IN",
+            "name_native": "తెలుగు",
+            "name_english": "Telugu",
+            "country_english": "India"
+        },
+        "quality": "medium",
+        "num_speakers": 39,
+        "speaker_id_map": {
+            "tef_05691": 0,
+            "tef_08318": 1,
+            "tef_01908": 2,
+            "tef_05994": 3,
+            "tef_06625": 4,
+            "tef_04261": 5,
+            "tef_04830": 6,
+            "tef_07789": 7,
+            "tef_09281": 8,
+            "tef_03689": 9,
+            "tef_06869": 10,
+            "tef_05705": 11,
+            "tef_05181": 12,
+            "tef_09935": 13,
+            "tef_08664": 14,
+            "tef_04213": 15,
+            "tef_06008": 16,
+            "tef_03910": 17,
+            "tef_01033": 18,
+            "tef_06566": 19,
+            "tef_05484": 20,
+            "tef_08712": 21,
+            "tef_06928": 22,
+            "tef_02828": 23,
+            "tem_00682": 24,
+            "tem_03338": 25,
+            "tem_04272": 26,
+            "tem_09015": 27,
+            "tem_02812": 28,
+            "tem_08680": 29,
+            "tem_06359": 30,
+            "tem_02769": 31,
+            "tem_07220": 32,
+            "tem_00974": 33,
+            "tem_05479": 34,
+            "tem_05425": 35,
+            "tem_09222": 36,
+            "tem_04771": 37,
+            "tem_08377": 38
+        },
+        "files": {
+            "te/te_IN/google/medium/te_IN-google-medium.onnx": {
+                "size_bytes": 76829619,
+                "md5_digest": "6401151bf0302399ba1271f3f041700f"
+            },
+            "te/te_IN/google/medium/te_IN-google-medium.onnx.json": {
+                "size_bytes": 6981,
+                "md5_digest": "a8acfc5345989ea84188a55703341ea1"
+            },
+            "te/te_IN/google/medium/MODEL_CARD": {
+                "size_bytes": 470,
+                "md5_digest": "5d5733670f00c4639cc07968111c9d51"
             }
         },
         "aliases": []
