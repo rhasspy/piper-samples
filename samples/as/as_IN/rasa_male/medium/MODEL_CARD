@@ -1,0 +1,21 @@
+# Model card for rasa_male (medium)
+
+* Language: as_IN (Assamese, India)
+* Speakers: 1
+* Quality: medium
+* Samplerate: 22,050Hz
+
+## Dataset
+
+* URL: https://huggingface.co/datasets/ai4bharat/Rasa
+* License: Attribution 4.0 International
+
+The male speaker of AI4Bharat Rasa (Varadhan et al., "Rasa: Building Expressive Speech Synthesis Systems for Indian Languages in Low-resource Settings", Interspeech 2024). Training used a 10-hour subset of the neutral recordings (8,483 clips); the emotion styles were left out, as were lines with digits or Latin letters. Bracketed English glosses and zero-width joiners were removed. Nukta letters are written as single characters (য় ড় ঢ়), and the Bengali র is written as the Assamese ৰ.
+
+## Training
+
+Finetuned from the rdh base model (medium quality; nl_BE, one Flemish speaker, CC0), with MRD and SDP.
+
+Default inference settings are noise_scale 0.5 and noise_w 0.333.
+
+Requires Piper 1.9.3 or higher, whose espeak-ng data reads the Assamese nukta letters (piper1-gpl #485).
